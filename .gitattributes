@@ -1,0 +1,6 @@
+# Keep the repository byte-identical regardless of the contributor's OS.
+* text=auto eol=lf
+
+*.png binary
+*.jpg binary
+*.ico binary

@@ -1,0 +1,12 @@
+/target
+/target-build
+/target-test
+
+# IDE
+.idea/
+.vscode/
+
+# Local artefacts
+*.pdf
+*.log
+/token.txt

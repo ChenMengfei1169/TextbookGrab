@@ -144,4 +144,6 @@ instead. Personal study use only — textbook copyright belongs to the publisher
 
 ## License
 
-[MIT](LICENSE) for the source code. Downloaded textbook content is not covered.
+Source code is released under the [Apache License 2.0](LICENSE) (includes an express
+patent grant). Downloaded textbook content is **not** covered by this license — the
+copyright belongs to the publisher and the platform.

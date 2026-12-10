@@ -6,7 +6,7 @@ rust-version = "1.88"
 description = "国家中小学智慧教育平台电子教材下载器，输出可检索文字的 PDF"
 license = "MIT"
 readme = "README.md"
-repository = "https://github.com/USERNAME/TextbookGrab"
+repository = "https://github.com/ChenMengfei1169/TextbookGrab"
 keywords = ["textbook", "education", "pdf", "egui", "downloader"]
 categories = ["gui"]
 
